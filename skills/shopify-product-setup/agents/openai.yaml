@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify Product Setup"
+  short_description: "Prepare a Shopify product for launch"
+  default_prompt: "Use $shopify-product-setup to prepare a product listing, shipping assumptions, pricing, and operational details for Shopify."

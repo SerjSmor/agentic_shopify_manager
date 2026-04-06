@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Definition"
+  short_description: "Define brand, names, and availability"
+  default_prompt: "Use $brand-definition to interview me, define my brand, generate store names, and check lightweight availability."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supplier Scan"
+  short_description: "Shortlist suppliers and assess buildability"
+  default_prompt: "Use $supplier-scan to find and compare suppliers for the current product and recommend the best supply setup."

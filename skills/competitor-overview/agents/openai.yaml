@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitor Overview"
+  short_description: "Map competitors and find positioning gaps"
+  default_prompt: "Use $competitor-overview to build a competitor overview for my product and identify the best positioning gap."

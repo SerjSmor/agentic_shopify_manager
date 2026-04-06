@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shop Product Idea"
+  short_description: "Find a viable dropshipping product idea"
+  default_prompt: "Use $shop-product-idea to interview me briefly and research strong product ideas for my Shopify shop."

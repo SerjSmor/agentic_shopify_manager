@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify API Access"
+  short_description: "Set up Shopify programmatic access"
+  default_prompt: "Use $shopify-programmatic-access to set up MCP and Shopify Admin API access for store management."
